@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CB's Kitchen | Authentic Homemade South Indian Food</title>
+  <meta name="description"
+    content="Order authentic homemade Idly Podi, Millet Idly, Athirasam, and more from CB's Kitchen. Freshly made with love! ❤️">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CB's Kitchen | Authentic Homemade South Indian Food">
+  <meta property="og:description"
+    content="Order authentic homemade Idly Podi, Millet Idly, Athirasam, and more from CB's Kitchen. Freshly made with love! ❤️">
+  <meta property="og:image" content="./images/Cbs%20logo.png">
+
+  <link rel="icon" href="./images/logo.png">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="logo-area">
+        <img src="./images/Cbs logo.png" alt="CB's Kitchen Logo" loading="lazy">
+        <span class="logo-text">CB's Kitchen</span>
+        <div id="status-badge" class="status-badge">
+          <div id="status-dot" class="status-dot"></div>
+          <span id="status-text">Closed</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle">☀️</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h2>Homemade Taste, Pure Love ❤️</h2>
+      <p>Freshly made with traditional recipes from our heart to your plate!</p>
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section container">
+    <h2>Our Specialties</h2>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+      <input type="text" id="menu-search" placeholder="Search for food... 🔍">
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filter-container">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="breakfast">Breakfast</button>
+      <button class="filter-btn" data-filter="sweets">Sweets</button>
+    </div>
+
+    <!-- Menu Grid (Content injected by JS) -->
+    <div class="menu-grid" id="menu-grid"></div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews-section">
+    <div class="container">
+      <h2>What Our Customers Say 💬</h2>
+      <div class="carousel-container">
+        <button class="carousel-btn prev-btn">&#10094;</button>
+        <div class="carousel-track-container">
+          <ul class="carousel-track">
+            <li class="review-card fade current-slide">
+              <p>“Idly so soft ah irundhuchu 😍 podi aroma super! Amma samayal madhiri taste ❤️.”</p>
+              <h4>- Keerthi R.</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </li>
+            <li class="review-card fade">
+              <p>“Millet Idly tumba chennagide! Healthy and tasty. Bisi bisi idli jothe chutney super combination! 😋”
+              </p>
+              <h4>- Ramesh B.</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </li>
+            <li class="review-card fade">
+              <p>“Mundhiri kothu vera level! 🍬 School days nyaabagam vandhuruchu. Semma authentic taste.”</p>
+              <h4>- Priya S.</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </li>
+            <li class="review-card fade">
+              <p>“Idli podi aroma super agide. Tumba spicy and flavourful. Must try for breakfast! 👌”</p>
+              <h4>- Karthik N.</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </li>
+            <li class="review-card fade">
+              <p>“Athirasam pichu podra maari irundhuchu! Perfect sweetness and softness. Romba nalla iruku.”</p>
+              <h4>- Anand K.</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </li>
+            <li class="review-card fade">
+              <p>“Achu Muruku so crispy! 😍 Makkale dont miss it. Semma snack time treat.”</p>
+              <h4>- Divya M.</h4>
+              <div class="stars">⭐⭐⭐⭐⭐</div>
+            </li>
+          </ul>
+        </div>
+        <button class="carousel-btn next-btn">&#10095;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Contact Us 📞</h2>
+      <p>We’re happy to serve you! Call or WhatsApp us for orders and enquiries.</p>
+      <p><strong>Phone:</strong> +91 9876543210</p>
+      <p><strong>Email:</strong> cbskitchen@gmail.com</p>
+      <div class="whatsapp-contact-area">
+        <p>Any enquiries? Contact us on WhatsApp:</p>
+        <a href="https://wa.me/918925409139" class="btn whatsapp-btn" target="_blank">
+          <img src="./images/whatsapp.png" alt="WhatsApp" class="wa-icon-mini" loading="lazy"> Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="cart-modal hidden">
+    <div class="cart-content">
+      <div class="cart-header">
+        <h3>Your Order 🛒</h3>
+        <button id="close-cart" class="close-btn">&times;</button>
+      </div>
+      <div id="cart-items" class="cart-items">
+        <!-- Cart items will be injected here -->
+        <p class="empty-msg">Your cart is empty.</p>
+      </div>
+      <div class="cart-footer">
+        <div class="total">Total: <span id="cart-total">₹0</span></div>
+        <button id="checkout-btn" class="btn checkout-btn">Order on WhatsApp 📲</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Cart Button (Visible when items added) -->
+  <button id="cart-float-btn" class="cart-float-btn hidden">
+    🛒 <span id="cart-count">0</span>
+  </button>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden">
+    <span id="close-lightbox" class="close-lightbox">&times;</span>
+    <img id="lightbox-img" class="lightbox-content" src="" alt="Zoomed Image">
+  </div>
+
+  <footer>
+    <p>© 2025 CB's Kitchen | Made with ❤️ by Sudhan</p>
+  </footer>
+</body>
+
+</html>
