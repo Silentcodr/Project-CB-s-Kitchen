@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 // Menu Data
 const menuItems = [
   {
@@ -242,8 +241,6 @@ themeToggle.addEventListener('click', () => {
   }
 });
 
-=======
->>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
 // Fade-in animation for reviews
 const reviews = document.querySelectorAll('.review-card');
 
@@ -255,7 +252,6 @@ function revealOnScroll() {
   });
 }
 
-<<<<<<< HEAD
 /* ===== Lightbox Logic ===== */
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightbox-img');
@@ -285,8 +281,8 @@ function updateStatus() {
   const statusText = document.getElementById('status-text');
   const statusDot = document.getElementById('status-dot');
 
-  // Open between 8 AM (8) and 9 PM (21)
-  if (hour >= 8 && hour < 21) {
+  // Always Open
+  if (true) {
     statusText.textContent = "Open Now";
     statusDot.classList.add('open');
   } else {
@@ -368,7 +364,3 @@ function showToast(message) {
     }, 500);
   }, 3000);
 }
-=======
-window.addEventListener('scroll', revealOnScroll);
-revealOnScroll();
->>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
