@@ -4,11 +4,16 @@
   --brand: #ffb703;
   --brand-hover: #ffd166;
   --card: #1b1c20cc;
+<<<<<<< HEAD
   --shadow: 0 20px 40px rgba(0, 0, 0, .35);
+=======
+  --shadow: 0 20px 40px rgba(0,0,0,.35);
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
   --radius: 18px;
   --maxw: 1100px;
 }
 
+<<<<<<< HEAD
 body.light-theme {
   --bg: #f2f2f5;
   /* Very light gray, Apple-like */
@@ -88,6 +93,9 @@ html {
   /* Height of sticky header + extra space */
 }
 
+=======
+/* ===== Base ===== */
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
@@ -106,10 +114,16 @@ body {
   position: sticky;
   top: 0;
   background: #000;
+<<<<<<< HEAD
   padding: 20px 0;
   /* slightly bigger for logo */
   z-index: 1000;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+=======
+  padding: 20px 0; /* slightly bigger for logo */
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
 }
 
 .header-row {
@@ -126,8 +140,12 @@ body {
 }
 
 .logo-area img {
+<<<<<<< HEAD
   width: 70px;
   /* increased size */
+=======
+  width: 70px; /* increased size */
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
   height: 70px;
   border-radius: 10px;
   object-fit: contain;
@@ -142,7 +160,11 @@ body {
   font-size: 1.8rem;
   font-weight: 700;
   color: var(--brand);
+<<<<<<< HEAD
   text-shadow: 0 0 6px rgba(255, 183, 3, 0.4);
+=======
+  text-shadow: 0 0 6px rgba(255,183,3,0.4);
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
   letter-spacing: 1px;
   transition: color 0.3s ease;
 }
@@ -203,6 +225,7 @@ body {
   color: var(--brand);
 }
 
+<<<<<<< HEAD
 
 /* Search Bar */
 .search-container {
@@ -268,6 +291,11 @@ body.light-theme #menu-search:focus {
 .menu-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+=======
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
   gap: 25px;
   margin-top: 30px;
 }
@@ -285,12 +313,16 @@ body.light-theme #menu-search:focus {
   transform: translateY(-5px);
 }
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
 .menu-card img {
   width: 100%;
   border-radius: var(--radius);
   height: 180px;
   object-fit: cover;
+<<<<<<< HEAD
   margin-bottom: 15px;
 }
 
@@ -331,6 +363,8 @@ body.light-theme #menu-search:focus {
 .add-btn:hover {
   background: var(--brand);
   color: #000;
+=======
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
 }
 
 /* ===== Reviews Section ===== */
@@ -367,6 +401,7 @@ body.light-theme #menu-search:focus {
 }
 
 /* ===== Contact Section ===== */
+<<<<<<< HEAD
 
 /* ===== WhatsApp Contact Area ===== */
 .whatsapp-contact-area {
@@ -405,6 +440,11 @@ body.light-theme #menu-search:focus {
 /* Remove Floating Button Styles */
 .whatsapp-float {
   display: none;
+=======
+.contact-section {
+  text-align: center;
+  padding: 60px 20px;
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
 }
 
 /* ===== WhatsApp Floating Icon ===== */
@@ -416,16 +456,25 @@ body.light-theme #menu-search:focus {
   background: #25d366;
   border-radius: 50%;
   padding: 10px;
+<<<<<<< HEAD
   border: 3px solid var(--brand);
   /* Golden border */
   box-shadow: inset 0 0 6px #000, 0 0 12px rgba(255, 183, 3, 0.6);
   /* Black inner + gold glow */
+=======
+  border: 3px solid var(--brand); /* Golden border */
+  box-shadow: inset 0 0 6px #000, 0 0 12px rgba(255,183,3,0.6); /* Black inner + gold glow */
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .whatsapp-float:hover {
   transform: scale(1.1);
+<<<<<<< HEAD
   box-shadow: inset 0 0 8px #000, 0 0 20px rgba(255, 209, 102, 0.9);
+=======
+  box-shadow: inset 0 0 8px #000, 0 0 20px rgba(255,209,102,0.9);
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
 }
 
 .whatsapp-float img {
@@ -447,6 +496,7 @@ footer {
   .header-row {
     flex-direction: column;
     text-align: center;
+<<<<<<< HEAD
     gap: 15px;
   }
 
@@ -463,6 +513,8 @@ footer {
 
   .logo-area {
     flex-direction: row;
+=======
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
   }
 
   .logo-area img {
@@ -473,6 +525,7 @@ footer {
   .logo-text {
     font-size: 1.5rem;
   }
+<<<<<<< HEAD
 
   .hero {
     padding: 80px 20px;
@@ -858,3 +911,6 @@ footer {
 body.light-theme .toast-notification {
   color: #fff;
 }
+=======
+}
+>>>>>>> dba88f9429da3ea13328c297ca34cdfbf8b890d5
