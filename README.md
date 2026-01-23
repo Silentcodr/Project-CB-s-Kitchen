@@ -44,4 +44,4 @@ Welcome to CB's Kitchen, your destination for authentic homemade South Indian de
 Optimized for Mobile, Tablet, and Desktop to ensure a smooth ordering experience on any device.
 
 ---
-*Made with ❤️ by Sudhan*
+*Made with ❤️ by Sudhan Santhosraj J*
