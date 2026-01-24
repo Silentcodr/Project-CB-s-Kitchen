@@ -6,7 +6,7 @@ Welcome to CB's Kitchen, your destination for authentic homemade South Indian de
 
 ## 🚀 Enhancements
 ### 🔍 Real-Time Menu Search
-- **Instant Filtering**: Type "Idly" or "Sweet" in the new search bar to instantly narrow down the menu.
+- **Instant Filtering**: Type "Idly" or "Sweet" in the new search bar to instantly narrow down the menu. 
 - **No Reloads**: Fast, client-side filtering powered by JavaScript.
 
 ### 🍞 Toast Notifications
